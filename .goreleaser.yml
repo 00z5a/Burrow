@@ -43,6 +43,7 @@ dockers:
   extra_files:
   - docker-config/burrow.toml
   build_flag_templates:
+  - "--platform=linux/amd64"
   - "--label=org.label-schema.schema-version=1.0"
   - "--label=org.label-schema.version={{ .Version }}"
   - "--label=org.label-schema.name={{ .ProjectName }}"
@@ -58,6 +59,7 @@ dockers:
   extra_files:
   - docker-config/burrow.toml
   build_flag_templates:
+  - "--platform=linux/arm64"
   - "--label=org.label-schema.schema-version=1.0"
   - "--label=org.label-schema.version={{ .Version }}"
   - "--label=org.label-schema.name={{ .ProjectName }}"
